@@ -1,0 +1,900 @@
+
+/* Modal for Edit */
+.modal_edit {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content_edit {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+}
+
+.close_edit {
+  color: #aaa;
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.btn_edit {
+  padding: 10px 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.btn_edit:hover {
+  background-color: #0056b3;
+}
+
+input[type="text"] {
+  width: 90%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+
+
+
+
+/* modal for appointments */
+.modal_appointments {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 99999999999; /* Ensure it’s on top of everything */
+}
+
+.modal-box_appointments {
+  position: absolute;
+  top: 50%; left: 25%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  z-index: 100000000; /* Optional: ensures box is above overlay */
+}
+
+input[type="date"] {
+  padding: 5px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+/* Click-to-toggle dropdown menu */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  /* background-color: #3498db;
+  color: white; */
+  border: none;
+  border-radius: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  width: max-content;
+  z-index: 1;
+  border-radius: 5px;
+  padding: 10%;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  margin-right: 50px;
+  right: -30px;
+  font-size: 20px;
+  /* transform: translateX(5px); Moves it 20px to the left */
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 5px 5px;
+  width: 100%;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.show {
+  display: block;
+}
+
+/*PUT FONTS HERE*/
+.squada-one-regular {
+    font-family: "Squada One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.ubuntu-family {
+    font-family: "Ubuntu", serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+
+.space-grotesk {
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+  
+.weight_800{
+  font-weight: 800;
+}
+.weight_500{
+  font-weight: 500;
+}
+/**/
+
+/*USEFUL CLASSES*/
+::-webkit-scrollbar {
+  display: none;
+}
+.flex{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* border: black 1px solid; */
+  width: 100%;
+}
+.flex_column{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.font_color_1{
+  color: #1e3611;
+}
+/**/
+
+body{
+    /* background-color: #1e3611; */
+    /* display: flex;
+    flex-direction: column; */
+    /* justify-content: center;
+    align-items: center;*/
+    height: 95%; 
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+button{
+  all: unset; 
+  cursor: pointer;
+}
+
+.level_1_container_1{
+    background-color: #ffffff;
+    /* border: 2px solid#d9e6d9; */
+    /* border: 2px solid#ff0000; */
+    height: 98vh;
+    width: 100%;
+    /* border-radius: 10px; */
+    overflow: hidden; 
+    display: flex;
+}
+
+
+
+
+/* START */
+/* LEFT SECTION NAVIGATION BAR */
+
+  .level_2_navigation_bar_1{
+    background-color: #d9e6d9;
+    width: 15%;
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+
+  .level_3_sub_navigation_bar_1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 80%;
+  }
+
+  .level_4_sub_navigation_bar_1_item_1{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 70%;
+    letter-spacing: 0.6vw;
+    text-align: center;
+  }
+
+  .level_4_sub_navigation_bar_1_item_2{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    font-size: 70%;
+    background-color: #79adec;
+    padding: 2%;
+    border-radius: 20px ;
+    width: 90%;
+    margin-left: 2%;
+    margin-right: 0%;
+  }
+
+  .level_4_sub_navigation_bar_1_item_3{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 70%;
+    letter-spacing: 0.2vw;
+    text-align: center;
+  }
+
+  .level_4_sub_navigation_bar_1_parent_item_1{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 90%;
+    margin-left: 5%;
+  }
+
+  .level_4_sub_navigation_bar_1_child_item_1{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 100%;
+    margin-left: 9%; 
+  }
+
+  .level_4_sub_navigation_bar_1_child_item_2{
+    font-family: "Space Grotesk", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 90%;
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .red{
+    color: red;
+  }
+
+/* LEFT SECTION NAVIGATION BAR */
+/* END */
+
+
+
+/*START*/
+/*RIGHT SECTION SUB CONTAINER*/
+  .level_2_sub_container_1{
+    background-color: #ffffff;
+    width: 85%;
+    height: 100%;
+    border-radius: 10px;
+    margin-left: 1%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  
+    /*START*/
+    /*HEADER*/
+      .level_3_sub_container_1_parent_section_1{
+        width: 100%;
+        height: 15%;
+        display: flex; 
+      }
+
+      .level_4_sub_container_1_child_section_1{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column
+      }
+
+   
+
+      .search_bar_logo{
+        width: 20px;
+        height: 15px;
+      }
+
+      .level_5_sub_container_1_child_section_1_item_1{
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 5vh;
+        background-color: #d9e6d9;
+        padding: 4%;
+        margin-left: -50%;
+        text-align: left;
+        width: 12.19vw;
+        border-top-right-radius: 100px;
+        border-bottom-right-radius: 100px;
+        display: flex;
+        align-items: center;
+      }
+
+      .level_6_sub_container_1_child_section_1_item_1_button_1{
+        width: 10vw;
+        height: 6vh;
+        border-radius: 50px;
+        background-color: rgb(243, 108, 108);
+        margin-left: -20px;
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .form_searchbar{
+        display: flex;
+        align-items: center;
+        border: #c4c4c4 1px solid;
+        width: 90%;
+        height: 20%;
+        padding: 2%;
+        border-radius: 50px;
+        justify-content: space-between;
+        margin-bottom: 10px;
+      }
+
+      .searchbar{
+        border: #ffffff 0px solid;
+        width: 100%;
+      }
+
+      .level_5_sub_container_1_child_section_1_item_3{
+        display: flex;
+        align-items: center;
+        border: #1e3611 1px solid;
+        width: 70%;
+        height: 40%;
+        border-radius: 100px;
+        
+      }
+
+
+
+      .level_6_sub_container_1_child_section_1_item_3_image_1{
+        margin-right: 5%;
+        width: 30px;
+        height: 30px; 
+        border-radius: 50%;
+        object-fit: cover; 
+        display: block;
+      }
+
+      .level_7_sub_container_1_child_section_1_item_3_doctor_name{
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 100%;
+        width: max-content;
+        margin-left: 5%;
+      }
+
+      .level_7_sub_container_1_child_section_1_item_3_specialization{
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 60%;
+        margin-left: 5%;
+      }
+    /*HEADER*/
+    /*END*/
+
+    
+    
+    /*START*/
+    /*LOWER SECTION*/
+    .level_3_sub_container_1_parent_section_2{
+      background-color: #ffffff;
+      width: 100%;
+      height: 85%;
+      border-radius: 10px;
+      display: flex;
+    }
+
+
+      /*START*/
+      /*LOWER SUB-SECTION 1*/
+      .level_4_sub_container_1_child_section_2{
+        background-color: #fff;
+        width: 15%;
+        height: 100%;
+        border-radius: 10px;
+        margin-right: 2%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-x: hidden;
+        border: #ffffff 1px solid;
+      }
+      #container{
+        /* margin-top: 5%; */
+        width: 100%;
+        /* padding: 10%; */
+        border-radius: 20px;
+        /* background-color: #d9e6d9;
+        border: #c4c4c4 1px solid; */
+      }
+      
+      .level_5_sub_container_1_child_section_2_item_1{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 20px;
+      }
+      
+
+      .level_5_sub_container_1_child_section_2_item_2{
+        font-family: "Ubuntu", serif;
+        font-weight: 600;
+        font-style: normal;
+        font-size:100%;
+      }
+
+      .level_5_sub_container_1_child_section_2_item_3{
+        font-family: "Ubuntu", serif;
+        font-weight: 500;
+        font-style: normal;
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        font-size: 100%;
+      }
+
+      .level_6_sub_container_1_child_section_2_item_1_image_1{
+        width: 30px;
+        height: 30px; 
+        border-radius: 50%;
+        object-fit: cover; 
+        display: flex;
+      }
+
+      .level_6_sub_container_1_child_section_2_item_1_button_1{
+        /* height: 10px;
+        width: auto; */
+        padding: 5%;
+        padding-left: 10%;
+        padding-right: 10%;
+
+        border-radius: 100px;
+        background-color: #ecf3ec;
+      }
+      #right_arrow{
+        width: 1rem;
+      }
+      .dynamic_div_container{
+        border: white 1px solid;
+        width: auto;
+        height: auto;
+        background-color: #d9e6d9;
+        margin-bottom: 10px;
+        /* padding-left: 10px;
+        padding-right: 10px; */
+        border-radius: 10px;
+
+        padding: 10px;
+
+      }
+      /*LOWER SUB-SECTION 1*/
+      /*END*/
+
+
+
+
+
+
+
+
+
+
+
+      
+      /*START*/
+      /*LOWER SUB-SECTION 2*/
+      
+      .level_4_sub_container_1_child_section_3{
+        background-color: #d9e6d9;
+        width: 85%;
+        height: 100%;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .level_5_sub_container_1_child_section_3_sub_section_1{
+        width: 100%;
+        height: 49.5%;
+        border-radius: 10px;
+        margin-bottom: 0.5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .level_6_sub_container_1_child_section_3_sub_section_1{
+        display: flex;
+        justify-content: space-between;
+        width: 80%;
+        height: 25%;
+      }
+      .level_6_sub_container_1_child_section_3_sub_section_1_item_1{
+        display: flex;
+        height: 100%;
+        width: 50%;
+        align-items: center;
+      }
+      .level_7_sub_container_1_child_section_3_sub_section_1_item_1_image_1{
+        width: 35px;
+        height: 35px; 
+        border-radius: 50%;
+        object-fit: cover; 
+        margin-right: 10%;
+      }
+      .level_7_sub_container_1_child_section_3_sub_section_1_item_1_information_1{
+        display: flex;
+        flex-direction: column;
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 70%;
+      }
+      .level_7_sub_container_1_child_section_3_sub_section_1_item_1_image_2{
+        display: flex;
+        height: 100%;
+        width: 50%;
+        align-items: center;
+        justify-content: right;
+        
+      }
+      .level_7_sub_container_1_child_section_3_sub_section_1_item_1_image_2 > img{
+        margin-right: 2%;
+      }
+
+      /******************************************************************************/
+
+      .level_6_sub_container_1_child_section_3_sub_section_2{
+        width: 80%;
+        height: 75%;
+        display: flex;
+      }
+
+      .level_7_sub_container_1_child_section_3_sub_section_1{
+        position: relative;
+        width: 50%;
+        height: 100%;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .level_7_sub_container_1_child_section_3_sub_section_2{
+        border: #b3b3b3 1px solid;
+        border-radius: 10px;
+        height: 100%;
+        width: 50%;
+        margin-left: 1vw;
+        overflow: hidden;
+      }
+      .level_8_sub_container_1_child_section_3_sub_section_1_image_1{
+
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: url('medclinic.png');
+        background-size:cover;
+        background-repeat:no-repeat;
+        background-position: center;
+        opacity: 0.5;
+        z-index: 1;
+        border-radius: inherit;
+      }
+      .level_8_sub_container_1_child_section_3_sub_section_1_information_1 {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+        margin-left: 5%;
+      }
+      .level_9_sub_container_1_child_section_3_sub_section_1_information_1_demographics{
+        font-size: 12px;
+        margin-bottom: -5%;
+        font-family: "Ubuntu", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        font-weight: bold;
+        color: rgb(0, 0, 0);
+       
+      }
+      .level_9_sub_container_1_child_section_3_sub_section_1_information_1_demographics > img{
+        width: 10%;
+        height: 50%;
+        
+      }
+      .level_9_sub_container_1_child_section_3_sub_section_1_information_1_demographics_info{
+        font-size: 12px;
+        margin-bottom: 1%;
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+      }
+
+      /******************************************************************************/
+
+      .level_8_sub_container_1_child_section_3_sub_section_2_header_1{
+        font-size: 80%;
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+      }
+      .level_8_sub_container_1_child_section_3_sub_section_2_header_1{
+        height: 10%;
+        margin-top: 5%;
+        margin-bottom: 5%;
+        margin-left: 5%;
+      }
+      .level_8_sub_container_1_child_section_3_sub_section_2_group_1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-y: scroll;
+        height: 80%;
+      }
+      .level_9_sub_container_1_child_section_3_sub_section_2_group_1{
+        display: flex;
+        height: 60%;
+      }
+      .level_10_sub_container_1_child_section_3_sub_section_2_sub_group_1{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+      }
+    
+
+      /******************************************************************************/
+
+      .level_11_sub_container_1_child_section_3_sub_section_2_sub_group_2_item_1, 
+      .level_12_sub_container_1_child_section_3_sub_section_2_sub_group_2_item_1, 
+      .level_12_sub_container_1_child_section_3_sub_section_2_sub_group_2_item_2{
+        font-size: 80%;
+        font-family: "Space Grotesk", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      .level_10_sub_container_1_child_section_3_sub_section_2_sub_group_2{
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        margin-left: 2vw;
+      }
+
+      .level_11_sub_container_1_child_section_3_sub_section_2_sub_group_2_item_2{
+        border: #b3b3b3 1px solid;
+        width: 100%;
+        border-radius: 10px;
+        padding: 5%;
+      }
+
+      /*LOWER SUB-SECTION 2*/
+      /*END*/
+
+
+
+    /*LOWER SECTION*/
+    /*END*/
+
+
+
+
+
+/*RIGHT SECTION SUB CONTAINER*/
+/*END*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+.patient_tab{
+  width: 80%;
+  display: flex;
+}
+.patient_tab_button{
+  margin-right: 1%;
+  margin-top: 1%;
+  margin-bottom: 1%;
+  padding: 1%;
+  border: #c4c4c4 1px solid;
+  border-radius: 20px;
+  font-family: "Ubuntu", serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 80%;
+  letter-spacing: 0.2vw;
+}
+
+#sub_div_2{
+  width: 100%;
+  height: 45%;
+  /* border-radius: 10px; */
+  margin-top: 0.5%;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+}
+
+.sub_midbox_center{
+  height: 100%;
+  width: inherit;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5%;
+}
+.sub_midbox_center1{
+  display: flex;
+  margin-bottom: 30px;
+  border-bottom: #1e3611 3px solid;
+
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  grid-template-rows: repeat(8, auto);
+  width: max-content;
+  margin: auto;
+}
+
+.grid-container1{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr;
+  width: max-content;
+  margin-left: 0;
+  justify-content: space-evenly;
+}
+.grid-item {
+  text-align: left;
+  margin-right: 1vw;
+  width: max-content;
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100%;
+}
+.grid-item1 {
+  text-align: left;
+  justify-content: center;
+  width: 15vw;
+  height: 4vh;
+  margin-left: 2vw;
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100%;
+}
+.grid-item2 {
+  text-align: center;
+  justify-content: center;
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100%;
+  
+}
+.grid-item3 {
+  text-align: left;
+  margin-right: 1vw;
+  width: 7vw;
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100%;
+}
+
+.print{
+  width: 10%;
+  height: 80%;
+  text-align: center;
+}
+
+.click_print{
+  border: #1e3611 1px solid;
+  width: 70%;
+  background-color: #d9e6d9;
+  font-family: "Space Grotesk", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 100%;
+  height: max-content;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+
+.click_print:hover{
+  background-color: rgb(197, 212, 197);
+
+}
+
+
+/* #container{
+  margin-bottom: 10px;
+  display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            margin-top: 20px;
+
+            border: #1e3611 1px solid;
+} */

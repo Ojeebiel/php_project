@@ -1,0 +1,719 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-size: 14px;
+}
+.v37_431 {
+  width: 100%;
+  height: 810px;
+  background: rgba(30,54,17,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.v37_432 {
+  width: 241px;
+  height: 71px;
+  background: rgba(255,230,67,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.v37_433 {
+  width: 162px;
+  color: rgba(255,255,255,1);
+  position: absolute;
+  top: 10px;
+  left: 255px;
+  font-family: Squada One;
+  font-weight: Regular;
+  font-size: 48px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_434 {
+  width: 90%;
+  height: 576px;
+  background: url("../images/v37_434.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 138px;
+  left: 85px;
+  overflow: hidden;
+}
+.v37_435 {
+  width: 100%;
+  height: 576px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 3px solid rgba(255,255,255,1);
+}
+.v38_383 {
+  width: 811px;
+  height: 270px;
+  background: url("../images/v38_383.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  margin: 20px;
+  opacity: 1;
+  position: absolute;
+  top: 113px;
+  left: 200px;
+  overflow: hidden;
+}
+.v37_498 {
+  width: 811px;
+  height: 125px;
+  background: url("../images/v37_498.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+}
+.v37_499 {
+  width: 811px;
+  height: 125px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 2px solid rgba(30,54,17,1);
+  box-shadow: -4px 4px 0px rgba(0.11764705926179886, 0.21176470816135406, 0.06666667014360428, 1);
+}
+.v37_500 {
+  width: 483px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 6px;
+  left: 277px;
+  font-family: Squada One;
+  font-weight: Regular;
+  font-size: 30px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_501 {
+  width: 461px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 52px;
+  left: 277px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_512 {
+  width: 72px;
+  height: 26px;
+  background: url("../images/v37_512.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 14px;
+  left: 724px;
+  overflow: hidden;
+}
+.v37_509 {
+  width: 72px;
+  height: 26px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 26px;
+  left: 0px;
+  border: 2px solid rgba(35,197,82,1);
+  box-shadow: -2px 2px 0px rgba(0, 0.7372549176216125, 0, 1);
+}
+.v37_511 {
+  width: 49px;
+  color: rgba(35,197,82,1);
+  position: absolute;
+  top: 2px;
+  left: 14px;
+  font-family: Ubuntu;
+  font-weight: Bold;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_513 {
+  width: 517px;
+  height: 42px;
+  background: url("../images/v37_513.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 73px;
+  left: 277px;
+  overflow: hidden;
+}
+.v37_507 {
+  width: 90px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_514 {
+  width: 180px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 21px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_266 {
+  width: 212px;
+  height: 21px;
+  background: url("../images/v38_266.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 21px;
+  left: 195px;
+  overflow: hidden;
+}
+.name {
+  color: #fff;
+}
+.v37_515 {
+  width: 212px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_508 {
+  width: 409px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 108px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_502 {
+  width: 249px;
+  height: 122px;
+  background: url("../images/v37_502.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  overflow: hidden;
+}
+.v38_366 {
+  width: 811px;
+  height: 125px;
+  background: url("../images/v38_366.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 300px;
+  left: 220px;
+  overflow: hidden;
+}
+.v38_367 {
+  width: 811px;
+  height: 125px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 2px solid rgba(30,54,17,1);
+  box-shadow: -4px 4px 0px rgba(0.11764705926179886, 0.21176470816135406, 0.06666667014360428, 1);
+}
+.v38_368 {
+  width: 483px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 6px;
+  left: 277px;
+  font-family: Squada One;
+  font-weight: Regular;
+  font-size: 30px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_369 {
+  width: 461px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 52px;
+  left: 277px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_370 {
+  width: 72px;
+  height: 26px;
+  background: url("../images/v38_370.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 14px;
+  left: 724px;
+  overflow: hidden;
+}
+.v38_371 {
+  width: 72px;
+  height: 26px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 26px;
+  left: 0px;
+  border: 2px solid rgba(35,197,82,1);
+  box-shadow: -2px 2px 0px rgba(0, 0.7372549176216125, 0, 1);
+}
+.v38_372 {
+  width: 49px;
+  color: rgba(35,197,82,1);
+  position: absolute;
+  top: 2px;
+  left: 14px;
+  font-family: Ubuntu;
+  font-weight: Bold;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_373 {
+  width: 517px;
+  height: 42px;
+  background: url("../images/v38_373.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 73px;
+  left: 277px;
+  overflow: hidden;
+}
+.v38_374 {
+  width: 90px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_375 {
+  width: 180px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 21px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_376 {
+  width: 212px;
+  height: 21px;
+  background: url("../images/v38_376.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 21px;
+  left: 195px;
+  overflow: hidden;
+}
+.name {
+  color: #fff;
+}
+.v38_378 {
+  width: 212px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_379 {
+  width: 409px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 0px;
+  left: 108px;
+  font-family: Ubuntu;
+  font-weight: Regular;
+  font-size: 15px;
+  opacity: 1;
+  text-align: left;
+}
+.v38_380 {
+  width: 249px;
+  height: 123px;
+  background: url("../images/v38_380.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  overflow: hidden;
+}
+.v37_436 {
+  width: 262px;
+  height: 576px;
+  background: url("../images/v37_436.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 138px;
+  left: 69px;
+  overflow: hidden;
+}
+.v37_437 {
+  width: 262px;
+  height: 576px;
+  background: rgba(255,255,255,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 9px solid rgba(255,255,255,1);
+}
+.v37_438 {
+  width: 173px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 127px;
+  left: 23px;
+  font-family: Space Grotesk;
+  font-weight: Regular;
+  font-size: 24px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_439 {
+  width: 173px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 429px;
+  left: 23px;
+  font-family: Space Grotesk;
+  font-weight: Regular;
+  font-size: 24px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_440 {
+  width: 173px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 228px;
+  left: 23px;
+  font-family: Space Grotesk;
+  font-weight: Regular;
+  font-size: 24px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_441 {
+  width: 211px;
+  color: rgba(30,54,17,1);
+  position: absolute;
+  top: 323px;
+  left: 23px;
+  font-family: Space Grotesk;
+  font-weight: Regular;
+  font-size: 24px;
+  opacity: 1;
+  text-align: left;
+}
+.v37_442 {
+  width: 243px;
+  height: 45px;
+  background: url("../images/v37_442.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 36px;
+  left: 9px;
+  overflow: hidden;
+}
+.v37_443 {
+  width: 243px;
+  height: 45px;
+  background: url("../images/v37_443.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 1px solid rgba(0,0,0,0.30000001192092896);
+  overflow: hidden;
+}
+.v37_444 {
+  width: 190px;
+  color: rgba(0,0,0,1);
+  position: absolute;
+  top: 12px;
+  left: 30px;
+  font-family: Space Grotesk;
+  font-weight: Regular;
+  font-size: 14px;
+  opacity: 0.6000000238418579;
+  text-align: left;
+}
+.v37_445 {
+  width: 17px;
+  height: 18px;
+  background: url("../images/v37_445.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 14px;
+  left: 204px;
+  overflow: hidden;
+}
+.v37_446 {
+  width: 17px;
+  height: 18px;
+  background: rgba(0,0,0,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.name {
+  color: #fff;
+}
+.v37_451 {
+  width: 235px;
+  height: 45px;
+  background: url("../images/v37_451.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 174px;
+  left: 160px;
+  overflow: hidden;
+}
+.v37_452 {
+  width: 235px;
+  height: 45px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 1px solid rgba(0,0,0,0.20000000298023224);
+}
+.v37_453 {
+  width: 120px;
+  color: rgba(0,0,0,1);
+  position: absolute;
+  top: 15px;
+  left: 50px;
+  font-family: Ubuntu;
+  font-weight: Light;
+  font-size: 14px;
+  opacity: 1;
+  text-align: center;
+}
+.name {
+  color: #fff;
+}
+.v37_455 {
+  width: 235px;
+  height: 45px;
+  background: url("../images/v37_455.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 174px;
+  left: 440px;
+  overflow: hidden;
+}
+.v37_456 {
+  width: 235px;
+  height: 45px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 1px solid rgba(0,0,0,0.20000000298023224);
+}
+.v37_457 {
+  width: 170px;
+  color: rgba(0,0,0,1);
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  font-family: Ubuntu;
+  font-weight: Light;
+  font-size: 14px;
+  opacity: 1;
+  text-align: center;
+}
+.name {
+  color: #fff;
+}
+.v37_459 {
+  width: 235px;
+  height: 45px;
+  background: url("../images/v37_459.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 174px;
+  left: 725px;
+  overflow: hidden;
+}
+.v37_460 {
+  width: 235px;
+  height: 45px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 1px solid rgba(0,0,0,0.20000000298023224);
+}
+.v37_461 {
+  width: 120px;
+  color: rgba(0,0,0,1);
+  position: absolute;
+  top: 15px;
+  left: 50px;
+  font-family: Ubuntu;
+  font-weight: Light;
+  font-size: 14px;
+  opacity: 1;
+  text-align: center;
+}
+.name {
+  color: #fff;
+}
+.v37_463 {
+  width: 235px;
+  height: 45px;
+  background: url("../images/v37_463.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  opacity: 1;
+  position: absolute;
+  top: 174px;
+  left: 1010px;
+  overflow: hidden;
+}
+.v37_464 {
+  width: 235px;
+  height: 45px;
+  background: rgba(217,230,217,1);
+  opacity: 1;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border: 1px solid rgba(0,0,0,0.20000000298023224);
+}
+.v37_465 {
+  width: 120px;
+  color: rgba(0,0,0,1);
+  position: absolute;
+  top: 15px;
+  left: 50px;
+  font-family: Ubuntu;
+  font-weight: Light;
+  font-size: 14px;
+  opacity: 1;
+  text-align: center;
+}
+.name {
+  color: #fff;
+}
